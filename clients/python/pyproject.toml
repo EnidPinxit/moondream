@@ -19,7 +19,7 @@ reportMissingParameterType = false
 
 [tool.poetry.dependencies]
 python = "^3.10"
-pillow = "^10.4.0"
+pillow = "^12.2.0"
 numpy = "^2.1.2"
 onnxruntime = { version = ">=1.19.2", optional = true }
 tokenizers = { version = ">=0.20.1", optional = true }
